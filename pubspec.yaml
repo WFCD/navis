@@ -14,7 +14,7 @@ dependencies:
   animations: ^3.0.0
   arbi_api:
     path: packages/arbi_api
-  bloc: ^9.2.1
+  bloc: ^9.2.2
   cache:
     path: packages/cache
   cached_network_image: ^4.0.7
