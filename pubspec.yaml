@@ -76,7 +76,7 @@ dependencies:
     path: packages/worldstate_repository
 
 dev_dependencies:
-  bloc_test: ^10.0.0
+  bloc_test: ^10.0.1
   build_runner: ^2.16.2
   commitlint_cli: ^0.8.1
   flutter_gen_runner: ^5.14.1
