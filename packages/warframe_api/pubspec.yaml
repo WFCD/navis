@@ -9,7 +9,7 @@ environment:
 resolution: workspace
 
 dependencies:
-  dart_mappable: ^4.8.0
+  dart_mappable: ^4.11.0
   html: ^0.15.6
   http: ^1.6.0
 
