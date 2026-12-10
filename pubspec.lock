@@ -633,10 +633,10 @@ packages:
     dependency: "direct dev"
     description:
       name: go_router_builder
-      sha256: "95a17e1614b808a627eebe9c4e6dbdd25e6afbdd9476baf58ff5e08081af782a"
+      sha256: "3e982d674f19803e7ee4f162a9cecdfcc4184f27dffa869d2f1248bec13b11ee"
       url: "https://pub.dev"
     source: hosted
-    version: "4.5.3"
+    version: "4.5.4"
   graphs:
     dependency: transitive
     description:
