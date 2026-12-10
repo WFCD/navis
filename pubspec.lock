@@ -85,18 +85,18 @@ packages:
     dependency: "direct main"
     description:
       name: bloc
-      sha256: c3e0f19010c7a337d789b17993863563e6847f17871bcd0b96232cded59d675c
+      sha256: "067436778f1cda2ce859b4fbc640dddf008d3101c35daa7bbdee88725c9e8637"
       url: "https://pub.dev"
     source: hosted
-    version: "9.2.2"
+    version: "9.2.3"
   bloc_test:
     dependency: "direct dev"
     description:
       name: bloc_test
-      sha256: "1dd549e58be35148bc22a9135962106aa29334bc1e3f285994946a1057b29d7b"
+      sha256: "9e7cde1161b40601bd94ab89def28ad54cf3f37ef5268d42b54c69deb813bbd5"
       url: "https://pub.dev"
     source: hosted
-    version: "10.0.0"
+    version: "10.0.2"
   boolean_selector:
     dependency: transitive
     description:
@@ -482,10 +482,10 @@ packages:
     dependency: "direct main"
     description:
       name: flutter_bloc
-      sha256: "340acf8bb63ac20b452b7f90c228d6136d112d1d0ede934055d24b90fc2a8511"
+      sha256: "09b8b12a3b9efb68d8c2b76059e0560d87f1660b0cbea9fa542f652de25c457e"
       url: "https://pub.dev"
     source: hosted
-    version: "9.1.2"
+    version: "9.1.3"
   flutter_cache_manager:
     dependency: transitive
     description:
@@ -625,10 +625,10 @@ packages:
     dependency: "direct main"
     description:
       name: go_router
-      sha256: d4105f50c438c37d0d1372b1fbf1617fe9be398b559fa29d2067756ebbd42b69
+      sha256: b86ef3b76bdc2d22b8080d8e09218d22f636150b55eacf45dd203a94113b190a
       url: "https://pub.dev"
     source: hosted
-    version: "18.1.4"
+    version: "18.2.0"
   go_router_builder:
     dependency: "direct dev"
     description:
@@ -657,26 +657,26 @@ packages:
     dependency: "direct main"
     description:
       name: hive_ce
-      sha256: "03ac73b673f98f48d7a3c364bb0b646a88f931240453e0f389ffcc0e18c5379f"
+      sha256: "0fc3aa8bc379fb33352ff7cd839b68f7b0d775a041096040cac4490b9c1ad47f"
       url: "https://pub.dev"
     source: hosted
-    version: "2.24.0"
+    version: "2.25.0"
   hive_ce_flutter:
     dependency: "direct main"
     description:
       name: hive_ce_flutter
-      sha256: "13f027a0c595ba4d1e705ae211a2d4b714ea00602227c2e6e27139b2510823e2"
+      sha256: "4b7fa78d7895fc7e2bb6cd367230e3381defc3c14dcc3751351207a67bc74b18"
       url: "https://pub.dev"
     source: hosted
-    version: "2.6.0"
+    version: "2.6.2"
   hive_ce_generator:
     dependency: transitive
     description:
       name: hive_ce_generator
-      sha256: "5b0e497fd756e863060e244fca409bc9632bf4f522ac12dcf40b9d2d81785e94"
+      sha256: "4b0ad798ba5b95056f0b6105372416396000927dbd13bd6018c1b172dd292fb1"
       url: "https://pub.dev"
     source: hosted
-    version: "1.12.1"
+    version: "1.12.2"
   hooks:
     dependency: transitive
     description:
@@ -737,10 +737,10 @@ packages:
     dependency: "direct main"
     description:
       name: hydrated_bloc
-      sha256: "1444375ee775d25e1c2ad175f8fe3b2041b3d5db63b27ca939a927020c90a208"
+      sha256: "4a6ba52de28640f59c47d9a0ef757989e7bec99597df8a2beddff49736b662e9"
       url: "https://pub.dev"
     source: hosted
-    version: "11.0.0"
+    version: "11.0.2"
   image:
     dependency: transitive
     description:
@@ -769,10 +769,10 @@ packages:
     dependency: "direct main"
     description:
       name: internet_connection_checker_plus
-      sha256: "43edc904d8b8a9f5a2f871e9317a352ca005641b2f158a8b22732447c9f3994e"
+      sha256: e7bc10eeeb39127daba784784ec9772722766405cbff4e4be0e596b9b075fc3c
       url: "https://pub.dev"
     source: hosted
-    version: "3.1.2"
+    version: "3.1.3"
   intl:
     dependency: "direct main"
     description:
@@ -793,10 +793,10 @@ packages:
     dependency: transitive
     description:
       name: isolate_channel
-      sha256: bd56e1bb2787bed914158c2696943dc7254732bfea2c207aafca6bc930580fd4
+      sha256: c79d7ac344e6f7cd2e42b006b920be990136a59aa763f15c3c490350907710a4
       url: "https://pub.dev"
     source: hosted
-    version: "0.6.2"
+    version: "0.6.3"
   jni:
     dependency: transitive
     description:
@@ -897,10 +897,10 @@ packages:
     dependency: "direct main"
     description:
       name: material_ui
-      sha256: a6b19012df437a356cbc01f8ea22a105e07194c47c9a6009da0032a0ce35c4ab
+      sha256: a18af9f26adffed477925df0217e9a34e0ec932c5a67cc5588a7fa1e21e1cad7
       url: "https://pub.dev"
     source: hosted
-    version: "1.11.1"
+    version: "1.13.0"
   matomo_tracker:
     dependency: "direct main"
     description:
@@ -1065,50 +1065,50 @@ packages:
     dependency: transitive
     description:
       name: permission_handler
-      sha256: e6bcecadfe40df6b888141f23cbaf6ba6c3da49fb33f6ff887d060dd48544fbd
+      sha256: "92a4974876c5481afe75e7e08a368eac3e4a6983ec8932236f97cb17a606b060"
       url: "https://pub.dev"
     source: hosted
-    version: "13.0.2"
+    version: "13.1.1"
   permission_handler_android:
     dependency: transitive
     description:
       name: permission_handler_android
-      sha256: b1ce660f4d0dcaffdf2605a19544c129fb5adda4e6fd039992ae356c4e437039
+      sha256: "15d9e8147b5903c4ffa5b5e72df7183d3987f31c25d1bb07198e3c2aca0ae098"
       url: "https://pub.dev"
     source: hosted
-    version: "14.1.0"
+    version: "14.2.1"
   permission_handler_apple:
     dependency: transitive
     description:
       name: permission_handler_apple
-      sha256: f49cb15a064ea9d974fc7fbb302099353b7b170d07284e86e264561579e5bcf8
+      sha256: "9937fe2979530e9b74bf8a7ce76a7b2e79bcf1151eceba048d98d9bb931d7319"
       url: "https://pub.dev"
     source: hosted
-    version: "9.6.1"
+    version: "9.7.0"
   permission_handler_html:
     dependency: transitive
     description:
       name: permission_handler_html
-      sha256: "6ea98b3f17f60d3b527f2647ed2ab4dc0f6bfe25b22cb1c363f5d8f62252f6ac"
+      sha256: "1dffed7ec8822bc73bcf3ed63a881557764de8588dc1a8997b5e18ad430705c8"
       url: "https://pub.dev"
     source: hosted
-    version: "0.1.4+1"
+    version: "0.1.5"
   permission_handler_platform_interface:
     dependency: transitive
     description:
       name: permission_handler_platform_interface
-      sha256: ed86a61c190258fdd65de395ea0632822e3415c1faec38eae0c31b479c28a531
+      sha256: "5aee1ba1f56fc57a221e13ae3d8bf18084d56ecd6cc4d2db341799da8b26cd52"
       url: "https://pub.dev"
     source: hosted
-    version: "4.4.1"
+    version: "4.5.0"
   permission_handler_windows:
     dependency: transitive
     description:
       name: permission_handler_windows
-      sha256: caeae01858a0a7d2df67a445ac98e1ad95e55a0e77c73044f4e9b1c8c2289cbd
+      sha256: c508eefdb8525d975a89e4e17d889d0ec6b37540229a81557ae6feda6adf5244
       url: "https://pub.dev"
     source: hosted
-    version: "0.2.2"
+    version: "0.2.8"
   petitparser:
     dependency: transitive
     description:
@@ -1210,10 +1210,10 @@ packages:
     dependency: "direct main"
     description:
       name: replay_bloc
-      sha256: "1e9bc379bd64a0625ccf080a1618f3a9514ff3a998b7dd7a306379d4303318f3"
+      sha256: cca198a9a5b0a480ea0b389ee3c519da9d66bd768e6da09e76aa50ff1e98430b
       url: "https://pub.dev"
     source: hosted
-    version: "0.3.0"
+    version: "0.3.2"
   responsive_builder:
     dependency: "direct main"
     description:
@@ -1234,34 +1234,34 @@ packages:
     dependency: transitive
     description:
       name: sentry
-      sha256: e992b628e44525d906bb7407e13742997de1e4e38cd6f587bd36ae011f9aa5ed
+      sha256: "6ee3cbda9e6e442968a3a0e24ee0cd4bac1829c887bb130fdbdef7ae7f27195e"
       url: "https://pub.dev"
     source: hosted
-    version: "10.7.0"
+    version: "10.8.0"
   sentry_dart_plugin:
     dependency: "direct dev"
     description:
       name: sentry_dart_plugin
-      sha256: cc1adb7588488b397ba89ef72ba50eaa5852e44602094319128e95a9296e2a2e
+      sha256: "008de4cfba0ed0a42c4d518bcbdb9c1c6615b8bbdb8507cf44c2d728c6a4afc0"
       url: "https://pub.dev"
     source: hosted
-    version: "3.6.0"
+    version: "3.7.0"
   sentry_flutter:
     dependency: "direct main"
     description:
       name: sentry_flutter
-      sha256: d1ee60a20f38f12c8138ee2565c47e927c07f448b2105391f64c92debb53dd0c
+      sha256: e54032092c1635d1c289405026f121ab49a91971926fcc56d227d5f8624a5f53
       url: "https://pub.dev"
     source: hosted
-    version: "10.7.0"
+    version: "10.8.0"
   sentry_logging:
     dependency: "direct main"
     description:
       name: sentry_logging
-      sha256: "2854c9a98268dfa4d173e124d15904b93965953942739a492cd55d929181cb14"
+      sha256: "2d3ebe3ea7c2fef0294ce64cf747e7555d04303ed9ea41b07631eaa72b288864"
       url: "https://pub.dev"
     source: hosted
-    version: "10.7.0"
+    version: "10.8.0"
   settings_ui:
     dependency: "direct main"
     description:
