@@ -1746,11 +1746,11 @@ packages:
     dependency: transitive
     description:
       path: "packages/worldstate_models"
-      ref: "worldstate_models-v0.1.17+14"
-      resolved-ref: "15089a583eb76175134561ff640056752da66d70"
+      ref: "worldstate_models-v0.1.18+15"
+      resolved-ref: "350ea541c17db394bab40fbd9077a36d2a4e50d2"
       url: "https://github.com/SlayerOrnstein/wfcd_dart.git"
     source: git
-    version: "0.1.17+14"
+    version: "0.1.18+15"
   xdg_directories:
     dependency: transitive
     description:
