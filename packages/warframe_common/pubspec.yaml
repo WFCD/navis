@@ -14,20 +14,20 @@ dependencies:
     git:
       url: https://github.com/SlayerOrnstein/wfcd_dart.git
       path: packages/profile_models
-      ref: profile_models-v0.1.6+28
+      ref: profile_models-v0.1.7+29
   warframe_drop_data:
     git:
       url: https://github.com/SlayerOrnstein/wfcd_dart.git
       path: packages/warframe_drop_data
-      ref: warframe_drop_data-v0.1.10+4
+      ref: warframe_drop_data-v0.1.11+5
   warframe_worldstate_data:
     git:
       url: https://github.com/SlayerOrnstein/wfcd_dart.git
       path: packages/warframe_worldstate_data
-      ref: warframe_worldstate_data-v0.1.6+17
+      ref: warframe_worldstate_data-v0.1.7+18
   warframestat_client: ^5.5.1
   worldstate_models:
     git:
       url: https://github.com/SlayerOrnstein/wfcd_dart.git
       path: packages/worldstate_models
-      ref: worldstate_models-v0.1.18+15
+      ref: worldstate_models-v0.1.20+17

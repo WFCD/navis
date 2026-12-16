@@ -1161,11 +1161,11 @@ packages:
     dependency: transitive
     description:
       path: "packages/profile_models"
-      ref: "profile_models-v0.1.6+28"
-      resolved-ref: b86fd47dd6826bf21a82ae91280f454b45e3ceb5
+      ref: "profile_models-v0.1.7+29"
+      resolved-ref: "6aec9d81df69d25189fd3ac86d8ddf84f055fa8f"
       url: "https://github.com/SlayerOrnstein/wfcd_dart.git"
     source: git
-    version: "0.1.6+28"
+    version: "0.1.7+29"
   properties:
     dependency: transitive
     description:
@@ -1647,11 +1647,11 @@ packages:
     dependency: transitive
     description:
       path: "packages/warframe_drop_data"
-      ref: "warframe_drop_data-v0.1.10+4"
-      resolved-ref: b86fd47dd6826bf21a82ae91280f454b45e3ceb5
+      ref: "warframe_drop_data-v0.1.11+5"
+      resolved-ref: aea233b22a889e0a77228826114442b414fa4b8d
       url: "https://github.com/SlayerOrnstein/wfcd_dart.git"
     source: git
-    version: "0.1.10+4"
+    version: "0.1.11+5"
   warframe_icons:
     dependency: transitive
     description:
@@ -1665,11 +1665,11 @@ packages:
     dependency: transitive
     description:
       path: "packages/warframe_worldstate_data"
-      ref: "warframe_worldstate_data-v0.1.6+17"
-      resolved-ref: b86fd47dd6826bf21a82ae91280f454b45e3ceb5
+      ref: "warframe_worldstate_data-v0.1.7+18"
+      resolved-ref: "6aec9d81df69d25189fd3ac86d8ddf84f055fa8f"
       url: "https://github.com/SlayerOrnstein/wfcd_dart.git"
     source: git
-    version: "0.1.6+17"
+    version: "0.1.7+18"
   warframestat_client:
     dependency: transitive
     description:
@@ -1746,11 +1746,11 @@ packages:
     dependency: transitive
     description:
       path: "packages/worldstate_models"
-      ref: "worldstate_models-v0.1.18+15"
-      resolved-ref: "350ea541c17db394bab40fbd9077a36d2a4e50d2"
+      ref: "worldstate_models-v0.1.20+17"
+      resolved-ref: "6aec9d81df69d25189fd3ac86d8ddf84f055fa8f"
       url: "https://github.com/SlayerOrnstein/wfcd_dart.git"
     source: git
-    version: "0.1.18+15"
+    version: "0.1.20+17"
   xdg_directories:
     dependency: transitive
     description:
