@@ -16,7 +16,7 @@ dependencies:
     sdk: flutter
   flutter_custom_tabs: ^2.5.0
   gap: ^3.1.0
-  html: ^0.15.6
+  html: ^0.15.8
   intl: ^0.20.2
   material_ui: ^1.11.1
   meta: ^1.17.0
