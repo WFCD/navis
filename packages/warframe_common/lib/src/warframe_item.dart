@@ -1,7 +1,7 @@
 import 'package:warframestat_client/warframestat_client.dart';
 
 class WarframeItem {
-  WarframeItem({
+  new({
     required this.uniqueName,
     required this.name,
     required this.description,
@@ -17,7 +17,7 @@ class WarframeItem {
     required this.rewards,
   });
 
-  factory WarframeItem.fromApi(Map<String, dynamic> map) {
+  factory fromApi(Map<String, dynamic> map) {
     final drops = List<Map<String, dynamic>>.from(map['drops'] as List<dynamic>? ?? []);
     final rewards = List<Map<String, dynamic>>.from(map['rewards'] as List<dynamic>? ?? []);
 
@@ -38,7 +38,7 @@ class WarframeItem {
     );
   }
 
-  factory WarframeItem.fromDatabase(Map<String, dynamic> map) {
+  factory fromDatabase(Map<String, dynamic> map) {
     final drops = List<Map<String, dynamic>>.from(map['drops'] as List<dynamic>? ?? []);
     final rewards = List<Map<String, dynamic>>.from(map['rewards'] as List<dynamic>? ?? []);
 
