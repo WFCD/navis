@@ -1,3 +1,4 @@
+import 'package:collection/collection.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:navis/l10n/l10n.dart';
 import 'package:navis_ui/navis_ui.dart';
@@ -12,25 +13,36 @@ class ArchimedeaPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final reset = weeklyReset();
+    final colorScheme = ColorScheme.of(context);
 
     return Scaffold(
-      appBar: AppBar(),
-      body: ListView(
-        children: [
-          AppCard(
+      appBar: AppBar(
+        backgroundColor: colorScheme.surfaceContainerHighest,
+        title: Text(switch (archimedea.type) {
+          ArchimedeaType.deep => context.l10n.deepArchimedeaTitle,
+          ArchimedeaType.temporal => context.l10n.temporalArchimedeaTitle,
+          ArchimedeaType.unknonw => 'Unknown',
+        }),
+        bottom: PreferredSize(
+          preferredSize: const Size(double.infinity, 50),
+          child: Card(
+            elevation: 0,
+            color: colorScheme.surfaceContainerHigh,
             child: ListTile(
               title: Text('${context.l10n.archimedeaResetTitle}:'),
-              trailing: CountdownTimer(tooltip: MaterialLocalizations.of(context).formatFullDate(reset), expiry: reset),
+              trailing: CountdownTimer(
+                color: colorScheme.surfaceContainerHigh,
+                tooltip: MaterialLocalizations.of(context).formatFullDate(reset),
+                expiry: reset,
+              ),
             ),
           ),
+        ),
+      ),
+      body: ListView(
+        children: [
           _ArchimedeaMissionsCategory(missions: archimedea.missions),
           _PersonalModifierCategory(personalModifiers: archimedea.personalModifiers),
-          // const Divider(),
-          // ListTile(
-          //   title: Text(context.l10n.archimedeaWarningTitle),
-          //   subtitle: Text(context.l10n.archimedeaWarningSubtitle),
-          //   textColor: context.theme.colorScheme.onErrorContainer,
-          // ),
         ],
       ),
     );
@@ -45,25 +57,41 @@ class _ArchimedeaMissionsCategory extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final l10n = context.l10n;
-    final secondary = ColorScheme.of(context).secondary;
-    final titleStyle = TextTheme.of(context).titleSmall;
+    final textTheme = TextTheme.of(context);
 
     return Column(
       children: [
-        ...missions.map(
-          (m) => AppCard(
+        ...missions.mapIndexed(
+          (i, m) => AppCard(
+            margin: const EdgeInsets.all(6),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Padding(
-                  padding: const EdgeInsets.only(left: 16, top: 12),
-                  child: Text(
-                    m.missionType,
-                    style: Theme.of(context).textTheme.titleMedium?.copyWith(color: secondary),
+                  padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 4),
+                  child: Row(
+                    mainAxisAlignment: .spaceBetween,
+                    children: [
+                      Text(
+                        m.missionType,
+                        style: textTheme.titleLarge?.copyWith(fontWeight: FontWeight.bold),
+                      ),
+                      Text('Mission ${i + 1}'),
+                    ],
                   ),
                 ),
+                const Divider(),
                 ListTile(
-                  title: Text('${l10n.archimedeaDeviationTitle}: ${m.deviation.title}', style: titleStyle),
+                  title: Padding(
+                    padding: const EdgeInsets.only(bottom: 8),
+                    child: Row(
+                      children: [
+                        _Tag(label: l10n.archimedeaDeviationTitle),
+                        Gaps.gap4,
+                        Text(m.deviation.title, style: textTheme.titleMedium),
+                      ],
+                    ),
+                  ),
                   subtitle: Text(m.deviation.description),
                 ),
                 ...m.risks.map((rv) => _Risk(risk: rv)),
@@ -81,25 +109,22 @@ class _PersonalModifierCategory extends StatelessWidget {
 
   final List<PersonalModifiers> personalModifiers;
 
-  void _onExpansionChanged(BuildContext context, {bool isExpanded = false}) {
-    if (!isExpanded) return;
-
-    Future<void>.delayed(kThemeAnimationDuration, () {
-      if (!context.mounted) return;
-      Scrollable.ensureVisible(context, duration: kThemeAnimationDuration);
-    });
-  }
-
   @override
   Widget build(BuildContext context) {
     return AppCard(
-      child: ExpansionTile(
-        shape: LinearBorder.none,
-        onExpansionChanged: (value) => _onExpansionChanged(context, isExpanded: value),
-        title: Text(context.l10n.archimedeaPersonalModifierTitle),
-        children: personalModifiers
-            .map((pm) => ListTile(title: Text(pm.title), subtitle: Text(pm.description)))
-            .toList(),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 6),
+            child: Text(
+              context.l10n.archimedeaPersonalModifierTitle,
+              style: TextTheme.of(context).titleLarge?.copyWith(fontWeight: FontWeight.bold),
+            ),
+          ),
+          const Divider(),
+          ...personalModifiers.map((pm) => ListTile(title: Text(pm.title), subtitle: Text(pm.description))),
+        ],
       ),
     );
   }
@@ -115,42 +140,70 @@ class _Risk extends StatelessWidget {
     final textTheme = TextTheme.of(context);
     final colorScheme = ColorScheme.of(context);
 
-    final child = ListTile(
-      title: Text('${context.l10n.archimedeaRiskTitle}: ${risk.title}'),
-      titleTextStyle: textTheme.titleSmall,
-      subtitle: Text(risk.description),
-    );
-
     if (risk.isElite) {
-      const corner = Radius.circular(4);
-
-      return Column(
-        crossAxisAlignment: CrossAxisAlignment.end,
-        children: [
-          DecoratedBox(
-            decoration: BoxDecoration(
-              color: colorScheme.secondaryContainer,
-              borderRadius: const BorderRadius.only(topLeft: corner, topRight: corner),
+      return Padding(
+        padding: const EdgeInsets.all(8),
+        child: Material(
+          color: colorScheme.surfaceContainerHigh,
+          borderRadius: BorderRadius.circular(8),
+          child: ListTile(
+            title: Column(
+              crossAxisAlignment: .start,
+              spacing: 2,
+              children: [
+                Row(
+                  spacing: 4,
+                  children: [
+                    _Tag(color: colorScheme.primaryContainer, label: 'Elite'),
+                    _Tag(label: context.l10n.archimedeaRiskTitle),
+                  ],
+                ),
+                Text(
+                  risk.title,
+                  style: textTheme.titleMedium,
+                ),
+              ],
             ),
-            child: Padding(
-              padding: const EdgeInsets.symmetric(horizontal: 8),
-              child: Text(
-                'Elite',
-                style: textTheme.labelLarge,
-              ),
-            ),
+            subtitle: Text(risk.description),
           ),
-          DecoratedBox(
-            decoration: BoxDecoration(
-              border: BoxBorder.all(color: colorScheme.secondaryContainer, width: 4),
-              borderRadius: const BorderRadius.only(topLeft: corner, bottomLeft: corner, bottomRight: corner),
-            ),
-            child: child,
-          ),
-        ],
+        ),
       );
     }
 
-    return child;
+    return ListTile(
+      title: Row(
+        spacing: 4,
+        children: [
+          _Tag(label: context.l10n.archimedeaRiskTitle),
+          Text(
+            risk.title,
+            style: textTheme.titleMedium,
+          ),
+        ],
+      ),
+      subtitle: Text(risk.description),
+    );
+  }
+}
+
+class _Tag extends StatelessWidget {
+  const new({this.color, required this.label});
+
+  final Color? color;
+  final String label;
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      decoration: BoxDecoration(
+        color: color ?? ColorScheme.of(context).secondaryContainer,
+        borderRadius: BorderRadius.circular(8),
+      ),
+      padding: const EdgeInsets.all(6),
+      child: Text(
+        label,
+        style: TextTheme.of(context).labelMedium,
+      ),
+    );
   }
 }

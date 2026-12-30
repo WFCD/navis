@@ -1161,11 +1161,11 @@ packages:
     dependency: transitive
     description:
       path: "packages/profile_models"
-      ref: "profile_models-v0.1.9+31"
-      resolved-ref: e4e99a2a87d9c9c139939c763abbbb04f041abe2
+      ref: "profile_models-v0.1.10+32"
+      resolved-ref: "809ad5568df934bb8095df728343db6343290118"
       url: "https://github.com/SlayerOrnstein/wfcd_dart.git"
     source: git
-    version: "0.1.9+31"
+    version: "0.1.10+32"
   properties:
     dependency: transitive
     description:
@@ -1665,11 +1665,11 @@ packages:
     dependency: transitive
     description:
       path: "packages/warframe_worldstate_data"
-      ref: "warframe_worldstate_data-v0.1.9+20"
-      resolved-ref: e4e99a2a87d9c9c139939c763abbbb04f041abe2
+      ref: "warframe_worldstate_data-v0.1.10+21"
+      resolved-ref: "809ad5568df934bb8095df728343db6343290118"
       url: "https://github.com/SlayerOrnstein/wfcd_dart.git"
     source: git
-    version: "0.1.9+20"
+    version: "0.1.10+21"
   warframestat_client:
     dependency: transitive
     description:
@@ -1746,11 +1746,11 @@ packages:
     dependency: transitive
     description:
       path: "packages/worldstate_models"
-      ref: "worldstate_models-v0.1.23+20"
-      resolved-ref: e4e99a2a87d9c9c139939c763abbbb04f041abe2
+      ref: "worldstate_models-v0.1.24+21"
+      resolved-ref: "809ad5568df934bb8095df728343db6343290118"
       url: "https://github.com/SlayerOrnstein/wfcd_dart.git"
     source: git
-    version: "0.1.23+20"
+    version: "0.1.24+21"
   xdg_directories:
     dependency: transitive
     description:

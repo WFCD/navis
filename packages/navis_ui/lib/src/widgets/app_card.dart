@@ -4,14 +4,18 @@ class AppCard extends StatelessWidget {
   const new({
     super.key,
     this.color,
+    this.margin,
     this.contentPadding = const EdgeInsets.all(4),
     this.clipBehavior,
+    this.elevation = 6,
     required this.child,
   });
 
   final Color? color;
+  final EdgeInsetsGeometry? margin;
   final EdgeInsetsGeometry contentPadding;
   final Clip? clipBehavior;
+  final double elevation;
   final Widget child;
 
   @override
@@ -19,7 +23,8 @@ class AppCard extends StatelessWidget {
     return Card(
       color: color,
       clipBehavior: clipBehavior ?? .hardEdge,
-      elevation: 6,
+      elevation: elevation,
+      margin: margin,
       child: Padding(
         padding: contentPadding,
         child: child,
