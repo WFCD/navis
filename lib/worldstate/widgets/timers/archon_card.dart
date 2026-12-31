@@ -23,25 +23,23 @@ class ArchonHuntCard extends StatelessWidget {
   }
 
   SortieMission toSortieMission(Variant mission) {
-    return SortieMission(node: mission.node, objective: mission.node);
+    return SortieMission(node: mission.node, objective: mission.type);
   }
 
   @override
   Widget build(BuildContext context) {
-    return BlocBuilder<WorldstateBloc, WorldState>(
-      buildWhen: _buildWhen,
+    return BlocSelector<WorldstateBloc, WorldState, Sortie?>(
+      selector: (state) => switch (state) {
+        WorldstateSuccess() => state.seed.archonHunt,
+        _ => null,
+      },
       builder: (context, state) {
-        final archonHunt = switch (state) {
-          WorldstateSuccess() => state.seed.archonHunt,
-          _ => null,
-        };
-
-        final missions = archonHunt?.missions ?? [];
-        final expiry = archonHunt?.expiry ?? DateTime.now();
+        final missions = state?.missions ?? [];
+        final expiry = state?.expiry ?? DateTime.now();
 
         return SortieWidget(
-          faction: archonHunt?.faction ?? '',
-          boss: archonHunt?.boss ?? '',
+          faction: state?.faction ?? '',
+          boss: state?.boss ?? '',
           missions: missions.map(toSortieMission).toList(),
           timer: CountdownTimer(tooltip: context.l10n.countdownTooltip(expiry), expiry: expiry),
         );
