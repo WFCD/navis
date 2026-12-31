@@ -57,7 +57,7 @@ dependencies:
   responsive_builder: ^0.7.0
   rxdart: ^0.28.0
   # TODO update to v10 when its release for now we need this to update cronet to fix background fetching
-  sentry_flutter: ^10.8.0
+  sentry_flutter: ^10.10.0
   sentry_logging: ^10.8.0
   settings_repository:
     path: packages/settings_repository
@@ -88,7 +88,7 @@ dev_dependencies:
   husky: ^0.1.7
   mocktail: ^1.0.5
   path: ^1.8.3
-  sentry_dart_plugin: ^3.7.0
+  sentry_dart_plugin: ^3.9.0
   test: ^1.32.0
   very_good_analysis: ^11.1.0
 
