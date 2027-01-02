@@ -17,7 +17,7 @@ dependencies:
   bloc: ^9.2.3
   cache:
     path: packages/cache
-  cached_network_image: ^4.1.1
+  cached_network_image: ^4.1.2
   collection: ^1.19.0
   dynamic_color: ^2.1.0
   equatable: ^3.0.0
